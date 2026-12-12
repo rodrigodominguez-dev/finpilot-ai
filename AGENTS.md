@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Finance logic lives in `src/lib/finance/` as pure, framework-free modules (data, money, analytics, intent, engine); UI in `src/components/finpilot/` only renders `Reply` blocks. Why: rules stay testable and the UI never computes money.
+- All data access goes through the `FinanceService` interface in `src/lib/finance/service.ts`; components never import `data.ts`. Why: the local sample must be swappable for a backend (`/accounts/get`, `/transactions/get`) in one place.
+- Money is integer cents; format only with `formatUSD`. Why: avoids float rounding errors.
+- Any change to a finance rule updates `src/test/finance.test.ts` (`bunx vitest run`). Why: totals are the project's acceptance criteria.
+- No network calls, secrets or auth in this project. Why: closed frontend-only educational scope.
