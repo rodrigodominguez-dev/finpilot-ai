@@ -1,0 +1,173 @@
+{
+  "contas": {
+    "source": "Amostra fictícia local",
+    "unit": "USD cents",
+    "as_of": "2026-09-25",
+    "accounts": [
+      {
+        "id": "checking",
+        "name": "Plaid Checking",
+        "balance": 11000,
+        "available": 10000
+      },
+      {
+        "id": "saving",
+        "name": "Plaid Saving",
+        "balance": 21000,
+        "available": 20000
+      },
+      {
+        "id": "card",
+        "name": "Plaid Credit Card",
+        "debt": 41000,
+        "credit_available": null
+      },
+      {
+        "id": "business",
+        "name": "Plaid Business Credit Card",
+        "debt": 502000,
+        "credit_available": 498000
+      }
+    ],
+    "available": 30000,
+    "debt": 543000
+  },
+  "resumo": {
+    "source": "Amostra fictícia local",
+    "unit": "USD cents",
+    "as_of": "2026-09-25",
+    "count": 12,
+    "filters": {},
+    "consumption": 17800,
+    "categories": {
+      "alimentação": 8000,
+      "transporte": 2500,
+      "lazer": 2400,
+      "serviços": 4900
+    },
+    "pending": 1600
+  },
+  "setembro": {
+    "source": "Amostra fictícia local",
+    "unit": "USD cents",
+    "as_of": "2026-09-25",
+    "count": 11,
+    "filters": {
+      "start": "2026-09-01",
+      "end": "2026-09-25"
+    },
+    "consumption": 15800,
+    "categories": {
+      "alimentação": 6000,
+      "transporte": 2500,
+      "lazer": 2400,
+      "serviços": 4900
+    },
+    "pending": 1600
+  },
+  "extrato": {
+    "source": "Amostra fictícia local",
+    "unit": "USD cents",
+    "as_of": "2026-09-25",
+    "count": 12,
+    "filters": {},
+    "transactions": [
+      {
+        "date": "2026-09-25",
+        "account": "checking",
+        "label": "Padaria",
+        "category": "alimentação",
+        "amount": 1250,
+        "pending": false
+      },
+      {
+        "date": "2026-09-24",
+        "account": "checking",
+        "label": "Mercado",
+        "category": "alimentação",
+        "amount": 4250,
+        "pending": false
+      },
+      {
+        "date": "2026-09-23",
+        "account": "card",
+        "label": "Uber",
+        "category": "transporte",
+        "amount": 1800,
+        "pending": false
+      },
+      {
+        "date": "2026-09-22",
+        "account": "checking",
+        "label": "Salário",
+        "category": "renda",
+        "amount": -120000,
+        "pending": false
+      },
+      {
+        "date": "2026-09-21",
+        "account": "card",
+        "label": "Cafeteria",
+        "category": "alimentação",
+        "amount": 500,
+        "pending": false
+      },
+      {
+        "date": "2026-09-20",
+        "account": "card",
+        "label": "Cinema",
+        "category": "lazer",
+        "amount": 2400,
+        "pending": false
+      },
+      {
+        "date": "2026-09-19",
+        "account": "checking",
+        "label": "Restaurante",
+        "category": "alimentação",
+        "amount": 1600,
+        "pending": true
+      },
+      {
+        "date": "2026-09-18",
+        "account": "checking",
+        "label": "Transferência",
+        "category": "transferência",
+        "amount": 10000,
+        "pending": false
+      },
+      {
+        "date": "2026-09-18",
+        "account": "saving",
+        "label": "Transferência",
+        "category": "transferência",
+        "amount": -10000,
+        "pending": false
+      },
+      {
+        "date": "2026-09-17",
+        "account": "business",
+        "label": "Software",
+        "category": "serviços",
+        "amount": 4900,
+        "pending": false
+      },
+      {
+        "date": "2026-09-16",
+        "account": "checking",
+        "label": "Metrô",
+        "category": "transporte",
+        "amount": 700,
+        "pending": false
+      },
+      {
+        "date": "2026-08-31",
+        "account": "checking",
+        "label": "Mercado",
+        "category": "alimentação",
+        "amount": 2000,
+        "pending": false
+      }
+    ]
+  }
+}

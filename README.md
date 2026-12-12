@@ -1,12 +1,28 @@
 # FinPilot AI
 
+[**Abrir a demonstração**](https://finpilot-rodrigo.lovable.app) · [Servidor MCP em Python e guia de configuração](MCP_LOCAL.md) · [Especificação enviada ao Lovable](OpenSpec.md)
+
+**US$ 300 disponíveis, US$ 5.430 em dívida.** O assistente mostra por que o limite do cartão não aumenta o dinheiro que você tem na conta. Experimente perguntar quanto foi gasto em alimentação em setembro.
+
+![Consulta na versão publicada](conversa.jpg)
+
+## Demonstração técnica complementar
+
+Além do chat web, o repositório contém um [servidor Python independente](finpilot_mcp.py) para clientes MCP via STDIO. O navegador e o servidor usam cópias da mesma amostra sintética. **O chat não chama esse processo e não acessa contas externas.** Acesse as [respostas registradas via MCP](consultas_mcp.json) e execute `python test_finpilot.py` com Python 3.11+ para reproduzir o [teste de transporte](test_finpilot.py). As dez chamadas cobrem filtros, totais e rejeição de operações indevidas.
+
+![Saldos da amostra fictícia](saldos.jpg)
+
+Depois da primeira versão, foram acrescentados o servidor local, os testes Python, exemplos de consultas e as capturas do aplicativo. O ChatGPT (Codex) implementou e verificou essa parte complementar e auxiliou na publicação. As conexões Pluggy e Plaid permanecem como instruções para a etapa posterior. A amostra local não corresponde a uma extração do Sandbox.
+
+## Aplicativo web
+
 Assistente de consulta financeira em português — **demonstração com dados fictícios**.
 
 - **Autor:** Rodrigo Dominguez (ADS/UCB)
 - **Contexto:** projeto educacional DIO
 - **Data de referência da demonstração:** 25/09/2026
 
-> Este projeto é só um frontend demonstrável. Não há autenticação, backend, chamadas
+> O app publicado é um frontend demonstrável. Não há autenticação, backend, chamadas
 > externas, chaves de API nem modelo de IA ou MCP ativo. As respostas vêm de **regras
 > locais** sobre uma amostra estática. Nenhuma operação bancária real é executada e o
 > projeto **não** está conectado ao Plaid, ao Pluggy ou a qualquer instituição.
